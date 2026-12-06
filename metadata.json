@@ -1,0 +1,6 @@
+{
+  "name": "PUP ODRS — Online Document Request System",
+  "description": "Polytechnic University of the Philippines Online Document Request System for requesting academic records, uploading registrar requirements, tracking processing stages, and downloading official claim stubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
