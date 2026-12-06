@@ -14,6 +14,11 @@ export const metadata: Metadata = {
   title: 'PUP ODRS — Online Document Request System',
   description:
     'Polytechnic University of the Philippines Online Document Request System for requesting academic records, uploading registrar requirements, tracking processing stages, and downloading official claim stubs.',
+
+  icons: {
+    icon: '/images/favicon.png',
+  },
+
   openGraph: {
     title: 'PUP ODRS — Online Document Request System',
     description:
